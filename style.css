@@ -1,0 +1,313 @@
+/* http://meyerweb.com/eric/tools/css/reset/
+   v2.0 | 20110126
+   License: none (public domain)
+*/
+
+html, body, div, span, applet, object, iframe,
+h1, h2, h3, h4, h5, h6, p, blockquote, pre,
+a, abbr, acronym, address, big, cite, code,
+del, dfn, em, img, ins, kbd, q, s, samp,
+small, strike, strong, sub, sup, tt, var,
+b, u, i, center,
+dl, dt, dd, ol, ul, li,
+fieldset, form, label, legend,
+table, caption, tbody, tfoot, thead, tr, th, td,
+article, aside, canvas, details, embed,
+figure, figcaption, footer, header, hgroup,
+menu, nav, output, ruby, section, summary,
+time, mark, audio, video {
+  margin: 0;
+  padding: 0;
+  border: 0;
+  font-size: 100%;
+  font: inherit;
+  vertical-align: baseline;
+}
+/* HTML5 display-role reset for older browsers */
+article, aside, details, figcaption, figure,
+footer, header, hgroup, menu, nav, section {
+  display: block;
+}
+body {
+  line-height: 1;
+}
+ol, ul {
+  list-style: none;
+}
+blockquote, q {
+  quotes: none;
+}
+blockquote:before, blockquote:after,
+q:before, q:after {
+  content: '';
+  content: none;
+}
+table {
+  border-collapse: collapse;
+  border-spacing: 0;
+}
+
+/*START OF CUSTOM CSS*/
+
+/* COLOR PALETTE INFO
+Primary Color: 		#F4F4F4 	rgb(244, 244, 244)	hsl(0, 0%, 96%)
+Secondary Color: 	#F0A500 	rgb(240, 165, 0)	hsl(41, 100%, 47%)
+Accent Color: 		#CF7500		rgb(207, 117, 0)	hsl(34, 100%, 41%)
+Accent Color: 		#1A1C20		rgb(26, 28, 32)		hsl(220, 10%, 11%)
+*/
+
+/*==========navigation==========*/
+nav, footer {
+  background-color: #CF7500;
+  padding: 15px 0;
+  
+  /*flexible box layout see: https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_flexible_box_layout */
+  display: flex;
+  
+  /*  align items along the main axis of a flex container */
+  /* see https://developer.mozilla.org/en-US/docs/Web/CSS/justify-content */
+  justify-content: center;
+  
+  /*define the spacing between rows and columns in layout models */
+  /* see https://developer.mozilla.org/en-US/docs/Web/CSS/gap*/
+  gap: 10px;
+}
+
+/* default navigation */
+nav a {
+	background-color: #F0A500;
+	color: #1A1C20;
+	text-decoration: none;
+	padding: 10px 20px;
+	border-radius: 5px;
+	font-size: 24px;
+	font-family: 'Hacker', sans-serif;
+}
+
+nav a:hover {
+	background-color: hsl(41, 100%, 80%);
+}
+
+nav a.active {
+	background-color: hsl(39, 100%, 36%);
+	color: hsl(220, 10%, 96%)
+}
+
+/*=============body=============*/
+
+body {
+	background-color: hsl(0, 0%, 92%);
+}
+
+main {
+	display: block;
+	background-color: hsl(0, 0%, 96%);
+	margin: 10px;
+	margin-left: 18%;
+	width: 75vh;
+	border-radius: 2vh;
+}
+
+#greedHeader {
+	display: block;
+	font-size: 18vh;
+	text-align: center;
+	color: #CF7500;
+	margin-top: 3vh;
+}
+
+#greedDesc {
+	display: inline-block;
+	margin: 2vh;
+	max-width: 30vh;
+	font-size: 2vh;
+}
+
+#greedDepictions {
+	display: block;
+	margin: 2vh;
+	font-size: 2vh;
+}
+
+#mammonPainting {
+	display: inline-block;
+	margin: 2vh;
+	margin-bottom: 0;
+	width: 36vh;
+	border-radius: 2vh;
+}
+
+#mammonDesc {
+	display: block;
+	margin-left: 36.5vh;
+	width: 36vh;
+	text-align: center;
+	font-size: 1.5vh;
+}
+
+#sinnersHeader {
+	display: block;
+	font-size: 10.5vh;
+	text-align: center;
+	color: #CF7500;
+	margin-top: 3vh;
+}
+
+#wealthChart {
+	display: block;
+	max-width: 71vh;
+	margin: 2vh;
+	margin-bottom: 0vh;
+	border-radius: 2vh;
+}
+
+#wealthTable {
+	display: inline-block;
+	width: 25vh;
+	margin: 2vh;
+	border-radius: 2vh;
+	border: solid;
+	border-color: #b2b2b2;
+	border-width: 3px;
+}
+
+#wealthDistributionDesc {
+	display: inline-block;
+	margin: 2vh;
+	margin-left: 0vh;
+	width: 42vh;
+}
+
+.wealthDistributionDesc {
+	font-size: 2vh;
+}
+
+#samAltman, #elonMusk, #jackWelch {
+	display: inline-block;
+	max-width: 30vh;
+	border-radius: 15vh;
+	border: solid;
+	border-color: #1A1C20;
+	margin: 2vh;
+	margin-top: 0vh;
+}
+
+#samAltmanDesc, #jackWelchDesc {
+	display: inline-block;
+	margin: 2vh;
+	margin-left: 0vh;
+	max-width: 37vh;
+}
+
+.samAltmanDesc, .elonMuskDesc, .jackWelchDesc {
+	font-size: 1.8vh;
+}
+
+.samAltmanDesc#samHeader, .elonMuskDesc#elonHeader, .jackWelchDesc#jackHeader {
+	text-align: center;
+	font-size: 3vh;
+	margin-bottom: 1vh;
+}
+
+#samAltmanDescQ1 {
+	text-align: center;
+	font-style: italic;
+}
+
+#elonMuskDesc {
+	display: inline-block;
+	margin: 2vh;
+	margin-right: 0vh;
+	max-width: 37vh;
+}
+
+#sinnersSummary {
+	padding: 2vh;
+}
+
+.sinnersSummary {
+	font-size: 2vh;
+}
+
+#worldHeader {
+	display: block;
+	font-size: 12vh;
+	text-align: center;
+	color: #CF7500;
+	margin-top: 3vh;
+}
+
+#dataCenterDesc {
+	display: inline-block;
+	font-size: 1.8vh;
+	margin: 2vh;
+	margin-right: 0vh;
+	max-width: 28vh;
+}
+
+#dataCenterGraph {
+	display: inline-block;
+	max-width: 40vh;
+	margin: 2vh;
+	border-radius: 2vh;
+}
+
+#usDataCenterGraph {
+	display: inline-block;
+	max-width: 40vh;
+	margin: 2vh;
+}
+
+#usDataCenterDesc {
+	display: inline-block;
+	font-size: 1.8vh;
+	margin: 2vh;
+	margin-left: 0vh;
+	max-width: 28vh;
+}
+
+#dinnerPhoto {
+	display: block;
+	margin: 2vh;
+	border-radius: 2vh;
+	max-width: 71vh;
+}
+
+#politicsDesc {
+	display: block;
+	margin: 2vh;
+	font-size: 2vh;
+}
+
+.noClick {
+	cursor: default;
+}
+
+li {
+	list-style-type: disc;
+	margin-left: 2vh;
+	margin-bottom: 1vh;
+}
+
+/*============fonts=============*/
+.bevan-regular {
+  font-family: "Bevan", serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.bevan-regular-italic {
+  font-family: "Bevan", serif;
+  font-weight: 400;
+  font-style: italic;
+}
+
+
+.cabin-text-body {
+  font-family: "Cabin", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+  font-variation-settings:
+    "wdth" 100;
+}
